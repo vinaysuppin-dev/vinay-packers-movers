@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vinay Packers & Movers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="heading-container">
+        <span class="heading-text">Vinay Packers and Movers</span>
+        <span class="truck">🚚</span>
+      </div>
+      <p>Safe • Reliable • Affordable Relocation Services</p>
+      <a href="#booking" class="btn">Book Your Move</a>
+     </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services">
+    <h2>Our Services</h2>
+    <div class="service-cards">
+
+      <div class="card" onclick="openService('household')">
+        <img src="https://images.pexels.com/photos/4246239/pexels-photo-4246239.jpeg" alt="Household Shifting">
+        <h3>Household Shifting</h3>
+      </div>
+
+      <div class="card" onclick="openService('office')">
+        <img src="https://images.pexels.com/photos/669619/pexels-photo-669619.jpeg" alt="Office Relocation">
+        <h3>Office Relocation</h3>
+      </div>
+
+      <div class="card" onclick="openService('vehicle')">
+        <img src="https://images.pexels.com/photos/460634/pexels-photo-460634.jpeg" alt="Vehicle Transport">
+        <h3>Vehicle Transport</h3>
+      </div>
+
+      <div class="card" onclick="openService('packing')">
+        <img src="https://images.pexels.com/photos/4246092/pexels-photo-4246092.jpeg" alt="Packing and Loading">
+        <h3>Packing & Loading</h3>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Modal Popup -->
+  <div id="serviceModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeService()">&times;</span>
+      <img id="modalImage" src="" alt="Service">
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+    </div>
+  </div>
+
+  <!-- Booking Section -->
+  <section id="booking" class="booking">
+    <h2>Book Your Move</h2>
+    <form id="bookingForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="tel" id="phone" placeholder="Phone Number" required>
+      <input type="text" id="pickup" placeholder="Pickup Location" required>
+      <input type="text" id="drop" placeholder="Drop Location" required>
+      <input type="date" id="date" required>
+      <select id="vehicle" required>
+        <option value="">Select Vehicle</option>
+        <option>Mini Truck</option>
+        <option>Middle Truck</option>
+        <option>Large Truck</option>
+      </select>
+      <button type="submit" class="btn">Send via WhatsApp</button>
+    </form>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact">
+    <h2>Contact Us</h2>
+    <p>📞 Phone: +91 9844259318</p>
+    <p>📧 Email: info@vinaypackers.com</p>
+    <a href="https://wa.me/919844259318" class="btn">Chat on WhatsApp</a>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
